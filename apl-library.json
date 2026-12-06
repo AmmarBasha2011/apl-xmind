@@ -1,0 +1,20 @@
+{
+  "name": "xmind",
+  "package": "XMind",
+  "version": "1.0.0",
+  "title": "مكتبة xmind — مكتبة xmind للغة APL للغة APL",
+  "description": "مكتبة xmind للغة APL. كلمات عربية للغة APL تلف حزمة xmind.",
+  "entry": "xmind_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "XMind"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xmind"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xmind"
+}
